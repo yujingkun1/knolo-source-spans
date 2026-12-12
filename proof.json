@@ -1,0 +1,209 @@
+{
+  "pin": {
+    "sha256": "c5539e93df96a0d8df125e7052c7bfa5ca3065125e0097d27d792bb93de758b1",
+    "stateRoot": "sha256-e9fc2c06318aae2181081a789ce8f320e2f7c2cc2cf615a62e9a27c0f2720ce0",
+    "chunks": 12
+  },
+  "log": [
+    {
+      "id": "misroute",
+      "text": "net",
+      "raw": [
+        21,
+        24
+      ],
+      "lf": [
+        21,
+        24
+      ],
+      "range": {
+        "start": {
+          "line": 0,
+          "character": 16
+        },
+        "end": {
+          "line": 0,
+          "character": 19
+        }
+      },
+      "request": {
+        "imageId": "spans",
+        "objectId": "sha256-d88a2ede77590b11995737d6e834a5e021adef19d195c3da7851df284888fe18",
+        "stateRoot": "sha256-e9fc2c06318aae2181081a789ce8f320e2f7c2cc2cf615a62e9a27c0f2720ce0",
+        "start": 71,
+        "end": 74
+      },
+      "expectedText": "net"
+    },
+    {
+      "id": "duplicate",
+      "text": "net",
+      "raw": [
+        21,
+        24
+      ],
+      "lf": [
+        21,
+        24
+      ],
+      "range": {
+        "start": {
+          "line": 0,
+          "character": 16
+        },
+        "end": {
+          "line": 0,
+          "character": 19
+        }
+      },
+      "request": {
+        "imageId": "spans",
+        "objectId": "sha256-c267f9e5a5e2a2f21f06a4045883f3ff1aac41bd5acfe94d4b40348e27d6a849",
+        "stateRoot": "sha256-e9fc2c06318aae2181081a789ce8f320e2f7c2cc2cf615a62e9a27c0f2720ce0",
+        "start": 72,
+        "end": 75
+      },
+      "expectedText": "net"
+    },
+    {
+      "id": "decomposed",
+      "text": "长度",
+      "raw": [
+        30,
+        36
+      ],
+      "lf": [
+        29,
+        35
+      ],
+      "range": {
+        "start": {
+          "line": 1,
+          "character": 17
+        },
+        "end": {
+          "line": 1,
+          "character": 19
+        }
+      },
+      "request": {
+        "imageId": "spans",
+        "objectId": "sha256-e9c9da793d365e5119cd4d1eb2f40965ebdb30336f10b7088961c6064c8cf11d",
+        "stateRoot": "sha256-e9fc2c06318aae2181081a789ce8f320e2f7c2cc2cf615a62e9a27c0f2720ce0",
+        "start": 81,
+        "end": 87
+      },
+      "expectedText": "长度"
+    },
+    {
+      "id": "multiline",
+      "text": "join(\n    \"🎧\",\n    title\n)",
+      "raw": [
+        24,
+        56
+      ],
+      "lf": [
+        23,
+        52
+      ],
+      "range": {
+        "start": {
+          "line": 1,
+          "character": 6
+        },
+        "end": {
+          "line": 4,
+          "character": 1
+        }
+      },
+      "request": {
+        "imageId": "spans",
+        "objectId": "sha256-14cad3a11edfb8eeba6fbefb980d3f71538af39c275b0709654eebd15e343ede",
+        "stateRoot": "sha256-e9fc2c06318aae2181081a789ce8f320e2f7c2cc2cf615a62e9a27c0f2720ce0",
+        "start": 74,
+        "end": 103
+      },
+      "expectedText": "join(\n    \"🎧\",\n    title\n)"
+    },
+    {
+      "id": "normalized",
+      "text": "Key",
+      "raw": [
+        15,
+        20
+      ],
+      "lf": [
+        15,
+        20
+      ],
+      "range": {
+        "start": {
+          "line": 0,
+          "character": 13
+        },
+        "end": {
+          "line": 0,
+          "character": 16
+        }
+      },
+      "request": {
+        "imageId": "spans",
+        "objectId": "sha256-7c99e4f5152c7c8d7e6e5413c9713c43f053072480754cc4a3e13af2f161c3dc",
+        "stateRoot": "sha256-e9fc2c06318aae2181081a789ce8f320e2f7c2cc2cf615a62e9a27c0f2720ce0",
+        "start": 67,
+        "end": 72
+      },
+      "expectedText": "Key"
+    },
+    {
+      "id": "cluster",
+      "text": "β",
+      "raw": [
+        28,
+        30
+      ],
+      "lf": [
+        28,
+        30
+      ],
+      "range": {
+        "start": {
+          "line": 0,
+          "character": 19
+        },
+        "end": {
+          "line": 0,
+          "character": 20
+        }
+      },
+      "request": {
+        "imageId": "spans",
+        "objectId": "sha256-666bf265118064421ff7203514e3876845d6ee2fd5f3056b30371d5d0355ec7a",
+        "stateRoot": "sha256-e9fc2c06318aae2181081a789ce8f320e2f7c2cc2cf615a62e9a27c0f2720ce0",
+        "start": 77,
+        "end": 79
+      },
+      "expectedText": "β"
+    }
+  ],
+  "verify": {
+    "ok": true,
+    "version": "knolo-receipt-bundle-v1",
+    "type": "openclaw-knolo-query-v1",
+    "receiptId": "qr_c9c9b567c95149f88083da86",
+    "byteSha256": "c5539e93df96a0d8df125e7052c7bfa5ca3065125e0097d27d792bb93de758b1",
+    "stateRoot": "sha256-e9fc2c06318aae2181081a789ce8f320e2f7c2cc2cf615a62e9a27c0f2720ce0",
+    "principal": "box:reader",
+    "redactedCaller": true,
+    "integrity": "record-and-replay",
+    "decision": "allow"
+  },
+  "cite": {
+    "version": "knolo-verified-answer-v1",
+    "bundleSha256": "sha256-640a8e64aaace5275ee0194963535a5531bcd8f87cfdc52ed2d0bc25064463f8",
+    "pack": {
+      "byteSha256": "c5539e93df96a0d8df125e7052c7bfa5ca3065125e0097d27d792bb93de758b1",
+      "stateRoot": "sha256-e9fc2c06318aae2181081a789ce8f320e2f7c2cc2cf615a62e9a27c0f2720ce0"
+    }
+  }
+}

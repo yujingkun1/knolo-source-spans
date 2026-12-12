@@ -1,0 +1,206 @@
+[
+  {
+    "id": "misroute",
+    "source": "bill = (\"中🌏é\", net, tax)",
+    "sha256": "a6a5e7a4b15a3f83f6964d95eca56c03a4f1c05c6c84788245b039b695145b2c",
+    "ast": {
+      "lineno": 1,
+      "col_offset": 21,
+      "end_lineno": 1,
+      "end_col_offset": 24
+    },
+    "selection": "net",
+    "expected": {
+      "raw": [
+        21,
+        24
+      ],
+      "lf": [
+        21,
+        24
+      ],
+      "utf-8": [
+        21,
+        24
+      ],
+      "utf-16": [
+        16,
+        19
+      ],
+      "utf-32": [
+        15,
+        18
+      ]
+    }
+  },
+  {
+    "id": "duplicate",
+    "source": "pair = (\"中🌏é\", net, net)",
+    "sha256": "9bf56d78d1783cc736f424a3a9eef252520b5a678ce4473450031faf0fae1bc3",
+    "ast": {
+      "lineno": 1,
+      "col_offset": 21,
+      "end_lineno": 1,
+      "end_col_offset": 24
+    },
+    "selection": "net",
+    "expected": {
+      "raw": [
+        21,
+        24
+      ],
+      "lf": [
+        21,
+        24
+      ],
+      "utf-8": [
+        21,
+        24
+      ],
+      "utf-16": [
+        16,
+        19
+      ],
+      "utf-32": [
+        15,
+        18
+      ]
+    }
+  },
+  {
+    "id": "decomposed",
+    "source": "def f():\r\n\treturn (\"é📎\", 长度)",
+    "sha256": "8c2365ae90cab8562236353e569e411f02370a6402b75e4e0fc8cbb8297d03c0",
+    "ast": {
+      "lineno": 2,
+      "col_offset": 20,
+      "end_lineno": 2,
+      "end_col_offset": 26
+    },
+    "selection": "长度",
+    "expected": {
+      "raw": [
+        30,
+        36
+      ],
+      "lf": [
+        29,
+        35
+      ],
+      "utf-8": [
+        20,
+        26
+      ],
+      "utf-16": [
+        17,
+        19
+      ],
+      "utf-32": [
+        16,
+        18
+      ]
+    }
+  },
+  {
+    "id": "multiline",
+    "source": "title = \"標題\"\r\nout = join(\r\n    \"🎧\",\r\n    title\r\n)",
+    "sha256": "a38ae377ee6025dab1ea70bb539c78bba112ff454d0e7a0eaed8ccd9e972c7c1",
+    "ast": {
+      "lineno": 2,
+      "col_offset": 6,
+      "end_lineno": 5,
+      "end_col_offset": 1
+    },
+    "selection": "join(\r\n    \"🎧\",\r\n    title\r\n)",
+    "expected": {
+      "raw": [
+        24,
+        56
+      ],
+      "lf": [
+        23,
+        52
+      ],
+      "utf-8": [
+        6,
+        1
+      ],
+      "utf-16": [
+        6,
+        1
+      ],
+      "utf-32": [
+        6,
+        1
+      ]
+    }
+  },
+  {
+    "id": "normalized",
+    "source": "logs = (\"☕\", Key, Key)",
+    "sha256": "286caafe65838431dbb3e2991623365fad6f2b6c728df49c8f1c499b175f7d8f",
+    "ast": {
+      "lineno": 1,
+      "col_offset": 15,
+      "end_lineno": 1,
+      "end_col_offset": 20
+    },
+    "selection": "Key",
+    "expected": {
+      "raw": [
+        15,
+        20
+      ],
+      "lf": [
+        15,
+        20
+      ],
+      "utf-8": [
+        15,
+        20
+      ],
+      "utf-16": [
+        13,
+        16
+      ],
+      "utf-32": [
+        13,
+        16
+      ]
+    }
+  },
+  {
+    "id": "cluster",
+    "source": "x = (\"👩🏾‍💻\", α, β)",
+    "sha256": "766fe8243807f8450bb93ba674b6320c07e1bc10abb7e4df8dd491b7e94bcfdf",
+    "ast": {
+      "lineno": 1,
+      "col_offset": 28,
+      "end_lineno": 1,
+      "end_col_offset": 30
+    },
+    "selection": "β",
+    "expected": {
+      "raw": [
+        28,
+        30
+      ],
+      "lf": [
+        28,
+        30
+      ],
+      "utf-8": [
+        28,
+        30
+      ],
+      "utf-16": [
+        19,
+        20
+      ],
+      "utf-32": [
+        16,
+        17
+      ]
+    }
+  }
+]
